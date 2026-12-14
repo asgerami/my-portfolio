@@ -42,7 +42,8 @@ const featured = allProjects
 const archive = toArchive(allProjects.filter((p) => !featured.includes(p)));
 const ARCHIVE_PREVIEW = 5;
 
-const clientCount = allProjects.filter((p) => p.data.clientWork).length;
+/** Projects people can open and use right now (they carry a live link). */
+const liveCount = allProjects.filter((p) => p.data.demoUrl).length;
 
 /** Each service's proof: real projects, linked to a case study or the live site. */
 const services = SERVICES.map((s) => ({
@@ -308,8 +309,8 @@ function shortDate(date: Date) {
             <dd data-count={allProjects.length}>{allProjects.length}</dd>
           </div>
           <div>
-            <dt>Client builds</dt>
-            <dd data-count={clientCount}>{clientCount}</dd>
+            <dt>Live products</dt>
+            <dd data-count={liveCount}>{liveCount}</dd>
           </div>
           <div>
             <dt>Essays</dt>
