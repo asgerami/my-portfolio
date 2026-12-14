@@ -50,6 +50,7 @@ There is no page at \`${pathname}\` on this site.
 ## Where to look next
 
 - [Home](${at("/index.md")}): who I am and what I'm working on
+- [Services](${at("/services.md")}): custom software I build for people and companies
 - [Projects](${at("/projects.md")}): everything I have shipped
 - [Writing](${at("/blog.md")}): essays and notes
 - [About](${at("/about.md")}) and [Contact](${at("/contact.md")})

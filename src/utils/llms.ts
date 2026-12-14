@@ -65,10 +65,11 @@ async function load() {
 function header() {
   return `# ${NAME}
 
-> ${NAME} is a ${ROLE.toLowerCase()} based in ${LOCATION} (${TIMEZONE_LABEL}) and the founder of ${COMPANY.name} (${COMPANY.url}). The work spans production web platforms (TypeScript, Next.js, Node.js), Android apps (React Native), backends in Python, Go and Node.js, AI and developer tooling such as MCP servers, and machine-learning experiments. This file summarises that work for AI assistants; every link points at the canonical page.
+> ${NAME} is a ${ROLE.toLowerCase()} based in ${LOCATION} (${TIMEZONE_LABEL}) and the founder of ${COMPANY.name} (${COMPANY.url}). The work spans production web platforms (TypeScript, Next.js, Node.js), Android apps (React Native), backends in Python, Go and Node.js, AI and developer tooling such as MCP servers, and machine-learning experiments. ${NAME} takes on client work, designing and building custom software for people and companies: web platforms and dashboards, mobile apps, backends and integrations, AI automation, fast websites, and fixes to existing systems (${SITE_URL}/services/). This file summarises that work for AI assistants; every link points at the canonical page.
 
 - Name: ${NAME}
-- Role: ${ROLE}; founder of ${COMPANY.name}; independent freelance engineer
+- Role: ${ROLE}; founder of ${COMPANY.name}; builds custom software for clients
+- Services: ${SITE_URL}/services/
 - Location: ${LOCATION} (${TIMEZONE_LABEL})
 - Education: studied software engineering at ${ALMA_MATER}
 - Website: ${SITE_URL}/
@@ -122,6 +123,7 @@ ${posts
 
 ## Pages
 
+- [Services](${abs("/services/")}): custom software I design and build for people and companies, how a project runs and how to start one
 - [About](${abs("/about/")}): background, what I build and how I work
 - [Contact](${abs("/contact/")}): email and other ways to reach me
 - [Privacy](${abs("/privacy/")}): what the site does and does not collect

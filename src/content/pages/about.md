@@ -3,13 +3,14 @@ title: "About"
 heading: "About me"
 description: "Who Amir Aman is: a software engineer in Ethiopia and the founder of Driftwatch, building web platforms, Android apps, AI tooling and backends."
 pageType: "AboutPage"
-updated: 2026-10-25
+updated: 2026-12-14
 ---
 
 I'm Amir Aman, a software engineer based in Ethiopia and the founder of
 [Driftwatch](https://driftwatch.et/), a breaking-change radar for the third-party
-APIs a team depends on. Alongside it I work independently, building web platforms,
-Android apps and backends for clients and for my own products.
+APIs a team depends on. Alongside it I design and build custom software for people
+and companies: you bring the problem, I work out the solution, code it, ship it and
+keep it running. [Services](/services) has the details.
 
 ## What I build
 
@@ -51,5 +52,5 @@ competition robots. The full timeline is on the [experience page](/experience).
   [LinkedIn](https://www.linkedin.com/in/amiramaan/) and
   [Telegram](https://t.me/asgerami)
 
-If you want to work together or just talk about any of this, the
-[contact page](/contact) has the details.
+If you have a problem you want solved, or just want to talk about any of this,
+the [contact page](/contact) has the details.

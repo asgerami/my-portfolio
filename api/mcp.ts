@@ -248,6 +248,7 @@ async function callTool(name: string, args: Record<string, unknown>, origin: str
         [
           `${person.name}, ${person.role}, founder of ${person.company.name} (${person.company.url}).`,
           `Based in Ethiopia (GMT+3); usually replies to email within a day or two.`,
+          `Takes on client projects: web platforms, mobile apps, backends and integrations, AI automation, websites, and fixes to existing systems. Details: ${SITE}/services/`,
           ``,
           `Email: ${person.email}`,
           ...Object.entries(person.profiles).map(([k, v]) => `${PROFILE_LABELS[k] ?? k}: ${v}`),

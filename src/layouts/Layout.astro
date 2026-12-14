@@ -104,8 +104,11 @@ const structuredData = {
 
 const path = Astro.url.pathname.replace(/\/$/, "") || "/";
 const navLinks = [
+  { href: "/services", label: "Services", active: path.startsWith("/services") },
   { href: "/projects", label: "Work", active: path.startsWith("/projects") },
-  { href: "/experience", label: "Experience", active: path.startsWith("/experience") },
+  // Four links do not fit beside the brand and tools on small phones; the
+  // timeline is still linked from the homepage and the command palette.
+  { href: "/experience", label: "Experience", active: path.startsWith("/experience"), wide: true },
   { href: "/blog", label: "Writing", active: path.startsWith("/blog") },
 ];
 ---
@@ -292,7 +295,7 @@ const navLinks = [
 
             <ul class="site-nav__links">
               {navLinks.map((link) => (
-                <li>
+                <li class={link.wide ? "site-nav__wide" : undefined}>
                   <a href={link.href} aria-current={link.active ? "page" : undefined}>{link.label}</a>
                 </li>
               ))}
@@ -437,9 +440,19 @@ const navLinks = [
     text-decoration: none;
     transition: color 0.2s var(--ease-soft), background-color 0.2s var(--ease-soft);
   }
-  @media (min-width: 480px) {
+  @media (min-width: 600px) {
     .site-nav__links a {
       padding: 0.45rem 1rem;
+    }
+  }
+  @media (max-width: 539px) {
+    .site-nav__wide {
+      display: none;
+    }
+  }
+  @media (max-width: 359px) {
+    .site-nav__links a {
+      padding: 0.45rem 0.55rem;
     }
   }
   .site-nav__links a:hover {

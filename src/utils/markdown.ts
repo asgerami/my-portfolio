@@ -18,7 +18,9 @@ import {
   LOCATION,
   NAME,
   NOW,
+  PROCESS,
   ROLE,
+  SERVICES,
   SITE_URL,
   SOCIALS,
   TIMEZONE_LABEL,
@@ -145,12 +147,20 @@ async function build(): Promise<Doc[]> {
     doc({
       path: "/",
       title: `${NAME}, ${ROLE.toLowerCase()}`,
-      description: "Software engineer shipping real products and odd experiments.",
+      description: "Custom software, designed, built and shipped for people and companies.",
       type: "home",
       lastmod: BUILT,
       body: `I'm ${NAME}${INTRO}
 
 Based in ${LOCATION} (${TIMEZONE_LABEL}). Founder of [${COMPANY.name}](${COMPANY.url}). More about me: ${abs("/about/")}
+
+## Services
+
+I design and build custom software for people and companies:
+
+${SERVICES.map((s) => `- **${s.title}.** ${s.problem} ${s.summary}`).join("\n")}
+
+How a project runs: ${PROCESS.map((p, i) => `${i + 1}. ${p.title}`).join(", ")}. Details and how to start one: ${abs("/services/")}
 
 ## Now
 

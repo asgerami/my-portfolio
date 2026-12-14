@@ -14,6 +14,7 @@ import {
   LOCATION,
   NAME,
   ROLE,
+  SERVICES,
   SITE_DESCRIPTION,
   SITE_TITLE,
   SITE_URL,
@@ -64,6 +65,23 @@ export const baseGraph: SchemaNode[] = [
     alumniOf: { "@type": "CollegeOrUniversity", name: ALMA_MATER },
     worksFor: { "@id": COMPANY_ID },
     knowsAbout: KNOWS_ABOUT,
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Custom software services",
+      url: `${SITE_URL}/services/`,
+      itemListElement: SERVICES.map((s) => ({
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: s.title,
+          description: s.summary,
+          serviceType: "Software development",
+          areaServed: "Worldwide",
+          provider: personRef,
+          url: `${SITE_URL}/services/`,
+        },
+      })),
+    },
     sameAs: Object.values(SOCIALS),
   },
   {

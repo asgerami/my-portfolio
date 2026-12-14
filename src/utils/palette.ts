@@ -33,6 +33,7 @@ export async function paletteGroups(): Promise<PaletteGroup[]> {
       title: "Navigate",
       items: [
         { label: "Home", href: "/", keywords: "index start" },
+        { label: "Services", href: "/services", keywords: "hire build custom software solution freelance project help company" },
         { label: "Selected work", href: "/#work", keywords: "projects portfolio" },
         { label: "All projects", href: "/projects", keywords: "archive client freelance apps work" },
         { label: "Experience", href: "/experience", keywords: "career cv resume jobs" },
@@ -45,6 +46,7 @@ export async function paletteGroups(): Promise<PaletteGroup[]> {
     {
       title: "Actions",
       items: [
+        { label: "Start a project", href: "/contact", keywords: "hire build custom solution help company freelance" },
         { label: "Copy email address", action: "copy-email", hint: EMAIL, keywords: "contact mail hire" },
         { label: "Toggle theme", action: "toggle-theme", hint: "Light / Dark", keywords: "dark light mode" },
         { label: "Send an email", href: `mailto:${EMAIL}`, keywords: "contact hire" },
