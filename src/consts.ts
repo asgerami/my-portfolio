@@ -72,7 +72,7 @@ export const SERVICES = [
     summary:
       "Android apps built with React Native and Expo that work on a bad connection, keep data on the device when they should, and are ready for the Play Store.",
     includes: ["React Native", "Offline-first", "Play Store release"],
-    proof: ["hours-pay", "quadrille"],
+    proof: ["hours-pay", "quadrille", "leash"],
   },
   {
     id: "backend",
@@ -90,7 +90,7 @@ export const SERVICES = [
     summary:
       "Automations, bots and AI features that triage, sort, summarise and route, rules first so most of the work never needs a model and nothing gets invented. MCP servers so AI agents can use your product.",
     includes: ["LLM features", "Bots", "MCP servers", "Workflows"],
-    proof: ["mesob", "wrangl", "good-news-ethiopia"],
+    proof: ["mesob", "revenant", "forge-zero"],
   },
   {
     id: "sites",
